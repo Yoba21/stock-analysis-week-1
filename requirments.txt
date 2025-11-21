@@ -8,3 +8,15 @@ streamlit
 plotly-express
 matplotlib
 seaborn
+scikit-learn
+nltk
+tqdm
+yfinance
+vaderSentiment
+transformers
+torch
+pytest
+statsmodels
+python-dateutil
+spacy
+gensim
